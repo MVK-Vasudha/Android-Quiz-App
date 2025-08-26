@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E35B5B"
+    android:padding="24dp"
+    tools:context=".MainActivity">
+    <!-- Question Counter Text -->
+    <TextView
+        android:id="@+id/question_counter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textColor="#FFF"
+        android:textSize="18sp"
+        android:layout_below="@id/total_question"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"/>
+    <!-- Total Questions Header -->
+    <TextView
+        android:id="@+id/total_question"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:text="Total Questions"
+        android:textColor="#EEE0F1"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginTop="20dp"/>
+
+
+
+    <!-- Progress Bar -->
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="5"
+        android:progress="1"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_below="@id/question_counter"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Timer Text -->
+    <TextView
+        android:id="@+id/timer_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="30s"
+        android:textColor="#FFF"
+        android:textSize="20sp"
+        android:layout_below="@id/progressBar"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Scrollable Question and Answers -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/timer_text"
+        android:layout_above="@id/btn_submit"
+        android:layout_marginTop="20dp">
+
+        <LinearLayout
+            android:id="@+id/choices_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
+
+            <!-- Question Text -->
+            <TextView
+                android:id="@+id/question"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="This will be our question"
+                android:textColor="#F7F5F8"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="24dp"/>
+
+            <!-- Answer Buttons -->
+            <Button
+                android:id="@+id/ans_a"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#FFFFFF"
+                android:text="Ans A"
+                android:textColor="#000000"
+                android:textSize="20sp"
+                android:layout_marginBottom="12dp"/>
+
+            <Button
+                android:id="@+id/ans_b"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#FFFFFF"
+                android:text="Ans B"
+                android:textColor="#000000"
+                android:textSize="20sp"
+                android:layout_marginBottom="12dp"/>
+
+            <Button
+                android:id="@+id/ans_c"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#FFFFFF"
+                android:text="Ans C"
+                android:textColor="#000000"
+                android:textSize="20sp"
+                android:layout_marginBottom="12dp"/>
+
+            <Button
+                android:id="@+id/ans_d"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#FFFFFF"
+                android:text="Ans D"
+                android:textColor="#000000"
+                android:textSize="20sp"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- Explanation Text -->
+            <TextView
+                android:id="@+id/explanationTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textSize="16sp"
+                android:textColor="#000000"
+                android:background="#DDDDDD"
+                android:padding="8dp"
+                android:layout_marginTop="12dp"
+                android:visibility="gone"/>
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Submit Button -->
+    <Button
+        android:id="@+id/btn_submit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Submit"
+        android:textSize="20sp"
+        android:textColor="#000000"
+        android:backgroundTint="#65E614"
+        android:layout_alignParentBottom="true"
+        android:layout_marginTop="16dp"/>
+</RelativeLayout>
